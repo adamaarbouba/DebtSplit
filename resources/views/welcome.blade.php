@@ -70,7 +70,7 @@
         {{-- Decorative preview of a house ledger (static sample data) --}}
         <div class="ds-ledger" aria-hidden="true">
             <div class="flex items-center justify-between mb-3">
-                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400">Rue des Lilas</span>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400">Sample &middot; Rue des Lilas</span>
                 <span class="ds-chip"><i></i> Active</span>
             </div>
             <div class="ds-row"><div class="ds-av">A</div><div class="flex-1 font-bold">Amina</div><div class="font-black ds-owed">+ 120.00 <small>DH</small></div></div>

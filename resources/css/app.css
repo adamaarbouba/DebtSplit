@@ -35,7 +35,7 @@ body::before {
     background:
         radial-gradient(40% 35% at 15% 10%, rgba(245, 48, 3, 0.28), transparent 70%),
         radial-gradient(35% 30% at 85% 5%, rgba(255, 159, 67, 0.18), transparent 70%),
-        radial-gradient(45% 40% at 60% 100%, rgba(120, 40, 255, 0.16), transparent 70%);
+        radial-gradient(45% 35% at 60% 85%, rgba(120, 40, 255, 0.16), transparent 70%);
     animation: ds-drift 22s ease-in-out infinite alternate;
 }
 body::after {
@@ -209,3 +209,15 @@ a:hover > .ds-mark, a:hover .ds-mark { transform: rotate(-12deg) scale(1.08); }
     box-shadow: 0 8px 20px -8px rgba(245, 48, 3, .7);
 }
 footer p { color: #b4b0c2; }
+
+/* Horizontally scrolling tables: edge shadows show there is more, thin visible scrollbar */
+.ds-scroll {
+    background:
+        linear-gradient(to right, #12101a 30%, rgba(18,16,26,0)) left center / 2rem 100% no-repeat local,
+        linear-gradient(to left, #12101a 30%, rgba(18,16,26,0)) right center / 2rem 100% no-repeat local,
+        radial-gradient(farthest-side at 0 50%, rgba(245,48,3,.35), transparent) left center / .9rem 100% no-repeat scroll,
+        radial-gradient(farthest-side at 100% 50%, rgba(245,48,3,.35), transparent) right center / .9rem 100% no-repeat scroll;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(245,48,3,.6) transparent;
+}
+
