@@ -53,19 +53,6 @@
             Built for modern colocations.
         </p>
 
-        <div class="ds-rise ds-rise-4 flex justify-center gap-4">
-            <div class="flex -space-x-3 overflow-hidden">
-                @foreach ([1, 2, 3, 4] as $i)
-                    <div
-                        class="inline-flex h-10 w-10 rounded-full ring-2 ring-white dark:ring-[#07060a] bg-gray-200 dark:bg-gray-800 items-center justify-center text-xs font-bold text-gray-600 dark:text-gray-300">
-                        {{ $i }}
-                    </div>
-                @endforeach
-            </div>
-            <div class="text-sm self-center font-medium text-gray-600 dark:text-gray-400 ml-2">
-                Joined by 1,000+ roommates
-            </div>
-        </div>
 
         {{-- Decorative preview of a house ledger (static sample data) --}}
         <div class="ds-ledger" aria-hidden="true">
