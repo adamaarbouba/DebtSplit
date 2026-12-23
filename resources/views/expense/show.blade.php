@@ -53,7 +53,7 @@
                             class="text-[10px] font-black text-[#706f6c] dark:text-[#A1A09A] uppercase tracking-[0.2em] mb-4">
                             Total Amount</h3>
                         <p class="text-5xl font-black tracking-tighter text-black dark:text-white">
-                            {{ number_format($expense->total_payment, 2) }} <span class="text-sm">DH</span>
+                            <span data-countup>{{ number_format($expense->total_payment, 2) }}</span> <span class="text-sm">DH</span>
                         </p>
 
                         <div class="mt-8 pt-6 border-t border-gray-50 dark:border-[#3E3E3A] space-y-3">

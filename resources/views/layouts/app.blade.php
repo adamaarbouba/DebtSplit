@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html class="dark" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 
 <head>
     <meta charset="utf-8">
@@ -8,9 +8,11 @@
 
     <title>{{ config('app.name', 'DebtSplit') }}</title>
 
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600,700" rel="stylesheet" />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="theme-color" content="#07060a">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
@@ -33,7 +35,8 @@
         </main>
     </div>
 
-    <footer class="max-w-7xl mx-auto px-6 py-12 opacity-30">
+    <div class="ds-footer-line max-w-7xl mx-auto"></div>
+    <footer class="max-w-7xl mx-auto px-6 py-10 opacity-50">
         <p class="text-[10px] font-black uppercase tracking-widest text-center">
             &copy; {{ date('Y') }} DEBTSPLIT SYSTEM
         </p>

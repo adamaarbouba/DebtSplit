@@ -4,10 +4,7 @@
             <div class="flex">
                 <div class="shrink-0 flex items-center transition hover:scale-105 duration-300">
                     <a href="/" class="flex items-center gap-2">
-                        <div
-                            class="w-8 h-8 bg-[#f53003] rounded-lg flex items-center justify-center shadow-lg shadow-red-500/20">
-                            <span class="text-white font-black text-xl leading-none">$</span>
-                        </div>
+                        <svg class="ds-mark" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dsg34" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f53003"/><stop offset="1" stop-color="#ff9f43"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#0d0b12" stroke="rgba(255,255,255,.12)" stroke-width="2"/><circle cx="25" cy="32" r="14" fill="url(#dsg34)"/><circle cx="39" cy="32" r="14" fill="#34d399" fill-opacity=".85"/><path d="M32 20.1a14 14 0 0 1 0 23.8 14 14 0 0 1 0-23.8z" fill="#fff" fill-opacity=".92"/></svg>
                         <span class="text-xl font-bold tracking-tighter dark:text-white">
                             Debt<span class="text-[#f53003]">Split</span>
                         </span>
