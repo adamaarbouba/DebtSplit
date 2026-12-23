@@ -26,14 +26,14 @@
                 </a>
             </div>
 
-            <div class="w-full sm:max-w-md mt-2 px-8 py-10 bg-white dark:bg-[#161615] border border-[#19140010] dark:border-[#3E3E3A] shadow-sm overflow-hidden sm:rounded-3xl">
+            <div class="w-full sm:max-w-md px-4 sm:px-0"><div class="mt-2 px-8 py-10 bg-white dark:bg-[#161615] border border-[#19140010] dark:border-[#3E3E3A] shadow-sm overflow-hidden rounded-3xl">
                 <div class="mb-6 text-center">
                     <h2 class="text-xl font-bold tracking-tight dark:text-white">{{ $title ?? 'Welcome back' }}</h2>
                     <p class="text-xs text-[#706f6c] dark:text-[#A1A09A] mt-1 uppercase tracking-widest font-semibold">Secure Access</p>
                 </div>
 
                 {{ $slot }}
-            </div>
+            </div></div>
 
             <footer class="mt-8">
                 <p class="text-[10px] font-black uppercase tracking-[0.2em] text-[#706f6c] opacity-40">

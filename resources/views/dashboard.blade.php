@@ -6,11 +6,11 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
 
             {{-- Greeting Card --}}
             <div
-                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-gray-200 dark:border-[#3E3E3A] sm:rounded-2xl">
+                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-gray-200 dark:border-[#3E3E3A] rounded-2xl">
                 <div class="p-8 flex flex-col md:flex-row justify-between items-center gap-4">
                     <div class="text-center md:text-left">
                         <h3 class="text-lg font-medium text-gray-600 dark:text-gray-400">Good morning,</h3>
@@ -27,7 +27,7 @@
             </div>
 
             {{-- Workspace Card --}}
-            <div class="bg-white dark:bg-[#161615] border border-gray-200 dark:border-[#3E3E3A] sm:rounded-2xl p-8">
+            <div class="bg-white dark:bg-[#161615] border border-gray-200 dark:border-[#3E3E3A] rounded-2xl p-8">
 
                 @if ($activeColocation ?? null)
                     <h4 class="text-xs font-black uppercase tracking-widest text-[#d92602] dark:text-[#f53003] mb-6">
