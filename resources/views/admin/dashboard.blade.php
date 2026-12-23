@@ -6,7 +6,7 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             {{-- Statistics Grid --}}
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -46,26 +46,27 @@
             {{-- Users Table --}}
             <div
                 class="bg-white dark:bg-[#161615] rounded-2xl border border-gray-200 dark:border-[#3E3E3A] overflow-hidden">
-                <div class="p-8 border-b border-gray-100 dark:border-[#3E3E3A] flex justify-between items-center">
+                <div class="p-4 sm:p-8 border-b border-gray-100 dark:border-[#3E3E3A] flex justify-between items-center">
                     <h3 class="font-black text-xl tracking-tighter text-gray-900 dark:text-white">User Directory</h3>
                 </div>
 
-                <div class="overflow-x-auto">
+                <p class="sm:hidden px-4 pb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500 dark:text-[#A1A09A]">Swipe sideways to see all columns &rarr;</p>
+                <div class="overflow-x-auto ds-scroll">
                     <table class="w-full text-left">
                         <thead
                             class="bg-gray-50 dark:bg-[#0a0a0a] text-gray-600 dark:text-gray-300 text-xs font-black uppercase tracking-[0.15em]">
                             <tr>
-                                <th scope="col" class="px-8 py-4">User</th>
-                                <th scope="col" class="px-8 py-4">Reputation</th>
-                                <th scope="col" class="px-8 py-4">Status</th>
-                                <th scope="col" class="px-8 py-4 text-right">Actions</th>
+                                <th scope="col" class="px-3 sm:px-8 py-4">User</th>
+                                <th scope="col" class="px-3 sm:px-8 py-4">Reputation</th>
+                                <th scope="col" class="px-3 sm:px-8 py-4">Status</th>
+                                <th scope="col" class="px-3 sm:px-8 py-4 text-right">Actions</th>
                             </tr>
                         </thead>
 
                         <tbody class="divide-y divide-gray-100 dark:divide-[#3E3E3A]">
                             @foreach ($users as $user)
                                 <tr class="hover:bg-gray-50/50 dark:hover:bg-white/5 transition-colors">
-                                    <td class="px-8 py-5">
+                                    <td class="px-3 sm:px-8 py-5">
                                         <div class="flex flex-col">
                                             <span class="font-bold text-gray-900 dark:text-white tracking-tight">
                                                 {{ $user->name }}
@@ -76,14 +77,14 @@
                                         </div>
                                     </td>
 
-                                    <td class="px-8 py-5">
+                                    <td class="px-3 sm:px-8 py-5">
                                         <span
                                             class="font-black tracking-tighter {{ $user->rep < 0 ? 'text-red-600 dark:text-red-400' : 'text-green-600 dark:text-green-400' }}">
                                             {{ $user->rep }} Rep
                                         </span>
                                     </td>
 
-                                    <td class="px-8 py-5">
+                                    <td class="px-3 sm:px-8 py-5">
                                         @if ($user->status === 'banned')
                                             <span
                                                 class="px-2 py-1 text-xs font-black uppercase tracking-widest rounded bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-300">
@@ -97,7 +98,7 @@
                                         @endif
                                     </td>
 
-                                    <td class="px-8 py-5 text-right">
+                                    <td class="px-3 sm:px-8 py-5 text-right">
                                         <form action="{{ route('admin.users.toggle-ban', $user->id) }}" method="POST">
                                             @csrf
                                             @method('PATCH')

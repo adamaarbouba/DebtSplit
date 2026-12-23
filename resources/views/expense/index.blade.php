@@ -6,12 +6,12 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
                 @forelse($expenses as $expense)
                     <a href="{{ route('expense.show', $expense->id) }}"
-                        class="block bg-white dark:bg-[#161615] overflow-hidden shadow-sm sm:rounded-2xl border border-[#19140010] dark:border-[#3E3E3A] transition-all hover:border-[#f53003]/30 hover:shadow-md group">
+                        class="block bg-white dark:bg-[#161615] overflow-hidden shadow-sm rounded-2xl border border-[#19140010] dark:border-[#3E3E3A] transition-all hover:border-[#f53003]/30 hover:shadow-md group">
 
                         <div class="p-6">
                             <div class="flex justify-between items-start mb-4">

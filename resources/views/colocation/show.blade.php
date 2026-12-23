@@ -55,7 +55,7 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
                 <div class="space-y-6">
@@ -66,7 +66,7 @@
                         </h3>
                         <p
                             class="text-5xl font-black tracking-tighter {{ $colocation->pivot->debt > 0 ? 'text-[#d92602] dark:text-[#f53003]' : 'text-green-600 dark:text-green-400' }}">
-                            {{ number_format($colocation->pivot->debt, 2) }} <span class="text-sm">DH</span>
+                            <span data-countup>{{ number_format($colocation->pivot->debt, 2) }}</span> <span class="text-sm">DH</span>
                         </p>
                         <div class="mt-8 pt-6 border-t border-gray-100 dark:border-[#3E3E3A]">
                             <p

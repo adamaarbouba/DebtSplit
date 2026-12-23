@@ -6,11 +6,11 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 @forelse($colocations as $colocation)
                     <div
-                        class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm sm:rounded-2xl border border-gray-200 dark:border-[#3E3E3A] flex flex-col transition-all hover:border-[#f53003]/30">
+                        class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm rounded-2xl border border-gray-200 dark:border-[#3E3E3A] flex flex-col transition-all hover:border-[#f53003]/30">
                         <div class="p-8 flex-1">
                             <div class="flex justify-between items-start mb-6">
                                 <h4 class="font-black text-2xl text-gray-900 dark:text-white tracking-tighter">

@@ -1,6 +1,6 @@
 # 🏠💰 DebtSplit
 
-> A simple and clean web app to help roommates track shared expenses and debts — without messy spreadsheets or endless group chat messages.
+> A simple and clean web app to help roommates track shared expenses and debts, without messy spreadsheets or endless group chat messages.
 
 DebtSplit gives every roommate a clear dashboard to see who owes what, across multiple shared houses.
 

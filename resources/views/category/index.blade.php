@@ -12,11 +12,11 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-5xl mx-auto sm:px-6 lg:px-8 space-y-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             {{-- Form to Add New Category --}}
             <div
-                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-[#19140010] dark:border-[#3E3E3A] sm:rounded-2xl p-8">
+                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-[#19140010] dark:border-[#3E3E3A] rounded-2xl p-8">
                 <h3 class="text-lg font-black tracking-tight text-black dark:text-white mb-6">Create New Category</h3>
 
                 <form action="{{ route('category.store', $colocation->id) }}" method="POST"
@@ -45,7 +45,7 @@
 
             {{-- List of Current Categories --}}
             <div
-                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-[#19140010] dark:border-[#3E3E3A] sm:rounded-2xl">
+                class="bg-white dark:bg-[#161615] overflow-hidden shadow-sm border border-[#19140010] dark:border-[#3E3E3A] rounded-2xl">
                 <div class="p-8 border-b border-gray-50 dark:border-[#3E3E3A]">
                     <h3 class="font-black text-xl tracking-tighter dark:text-white">Existing Categories</h3>
                 </div>
